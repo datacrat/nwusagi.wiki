@@ -1,0 +1,1 @@
+<p align="center">nwUsagi &copy; 2020 datacrat</p>
