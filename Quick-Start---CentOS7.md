@@ -121,4 +121,6 @@ $ sudo firewall-cmd --reload
 24. You will see a continuous line graph is drawn
 <img width="1372" alt="ScreenShot 2020-04-15 21 08 10" src="https://user-images.githubusercontent.com/62040535/79335659-58fec880-7f5d-11ea-8e24-b8a5f563db4d.png">
 
+Note: To update (refresh) the data to be drawn, navigate "Data" -> "nwUsage WDC (<device name>)" -> "Refresh".
+
 Enjoy!
