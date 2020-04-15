@@ -62,15 +62,15 @@ $ cd /var/lib
 $ sudo chmod g+w nwusagi/conf nwusagi/data/live nwusagi/tmp
 ```
 
-11. Check if "rtr" (192.168.1.254) is reachable via SNMP using "public" community
+11. Check if "rtr" (192.168.0.254) is reachable via SNMP using "public" community
 ```
-$ snmpwalk -v2c -c public 192.168.1.254 ifIndex
+$ snmpwalk -v2c -c public 192.168.0.254 ifIndex
 (You will see the series of the output like "IF-MIB::ifIndex.1 = INTEGER: 1")
 ```
 
 12. Add the entry for "rtr" into "nwusagi/conf/devices"
 ```
-$ echo -e "rtr\t192.168.1.254\tpublic" >> nwusagi/conf/devices
+$ echo -e "rtr\t192.168.0.254\tpublic" >> nwusagi/conf/devices
 ```
 
 13. Add a crontab entry to poll "rtr" every 5 minutes
